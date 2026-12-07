@@ -1,7 +1,7 @@
 name := "langchain4j"
 organization := "objektwerks"
 version := "5.0.0"
-scalaVersion := "3.10.1"
+scalaVersion := "3.10.2-RC1"
 libraryDependencies ++= {
   val langchain4jVersion = "1.13.0"
   Seq(
